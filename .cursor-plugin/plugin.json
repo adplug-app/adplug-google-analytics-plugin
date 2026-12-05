@@ -1,0 +1,36 @@
+{
+  "name": "adplug-google-analytics",
+  "displayName": "AdPlug: Google Analytics",
+  "version": "1.0.0",
+  "description": "Safely connect Google Analytics (GA4) to Grok, Grok Bot and Cursor, so your agent can report on traffic and key events, audit your tracking, find where funnels leak and, on a paid plan, make the GA4 setup changes you approve.",
+  "author": {
+    "name": "AdPlug",
+    "email": "support@adplug.app"
+  },
+  "publisher": "MEANDATA IT SRL",
+  "homepage": "https://adplug.app/integrations/google-analytics",
+  "repository": "https://github.com/adplug-app/adplug-google-analytics-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "adplug",
+    "google-analytics",
+    "ga4",
+    "analytics",
+    "web-analytics",
+    "key-events",
+    "funnels",
+    "tracking-audit",
+    "attribution",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "analytics",
+    "marketing",
+    "seo",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
