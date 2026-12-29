@@ -1,0 +1,12 @@
+{
+  "name": "google-analytics-by-adplug",
+  "version": "1.0.0",
+  "description": "See what moved in Google Analytics (GA4), audit your tracking and find where visitors drop out. Manage your GA4 setup with changes you approve, and use the reports to optimise your campaigns.",
+  "mcpServers": {
+    "adplug-google-analytics": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/google-analytics"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
